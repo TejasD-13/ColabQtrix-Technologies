@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --teal-primary: #1a5c5c;
+  --teal-dark: #104e4e;
+  --teal-light: #e8f4f4;
+  --bg-base: #f0f4f8;
+  --text-dark: #1a1a2e;
+  --text-muted: #6b7280;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background-color: var(--bg-base);
+  color: var(--text-dark);
+}
+
+/* Section badge styling */
+.section-badge {
+  @apply inline-block px-4 py-1 text-xs font-semibold tracking-widest uppercase border border-teal-primary text-teal-primary rounded-full mb-4;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f0f4f8;
+}
+::-webkit-scrollbar-thumb {
+  background: #1a5c5c;
+  border-radius: 3px;
+}
